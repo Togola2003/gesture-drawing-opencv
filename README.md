@@ -12,6 +12,8 @@
 
 <sub>Schéma de principe. Démonstration filmée : `[À COMPLÉTER PAR NLT]` (GIF de quelques secondes à ajouter dans `assets/`).</sub>
 
+**Fiche détaillée sur mon portfolio :** [togola-portfolio.vercel.app](https://togola-portfolio.vercel.app/fr/projects/vision-gestuelle)
+
 ## En bref
 
 | | |
