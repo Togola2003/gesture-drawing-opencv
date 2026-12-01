@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t">
+  <title id="t">Schéma : les 21 points de la main suivis par MediaPipe, l'index trace un dessin</title>
+  <defs>
+    <pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#22D3EE" stroke-opacity="0.07" />
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#0B1A2E" />
+  <rect width="800" height="450" fill="url(#g)" />
+
+  <!-- Trait dessiné par l'index -->
+  <path d="M120,120 C170,60 250,70 260,130 S330,210 410,150 S520,70 560,118" fill="none" stroke="#67E8F9" stroke-width="5" stroke-linecap="round" opacity="0.9" />
+
+  <!-- Squelette de la main (connexions MediaPipe) -->
+  <g fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="430,400 370,360 330,320 305,285 285,255" />
+    <polyline points="390,280 380,215 372,170 368,132" />
+    <polyline points="430,275 430,205 430,162 430,124" />
+    <polyline points="468,282 475,222 480,185 482,150" />
+    <polyline points="500,300 515,255 525,225 532,198" />
+    <polyline points="430,400 390,280 430,275 468,282 500,300 430,400" />
+  </g>
+  <g fill="#0B1A2E" stroke="#22D3EE" stroke-width="2">
+    <circle cx="430" cy="400" r="6" />
+    <circle cx="370" cy="360" r="5" /><circle cx="330" cy="320" r="5" /><circle cx="305" cy="285" r="5" /><circle cx="285" cy="255" r="5" />
+    <circle cx="390" cy="280" r="5" /><circle cx="380" cy="215" r="5" /><circle cx="372" cy="170" r="5" />
+    <circle cx="430" cy="275" r="5" /><circle cx="430" cy="205" r="5" /><circle cx="430" cy="162" r="5" /><circle cx="430" cy="124" r="5" />
+    <circle cx="468" cy="282" r="5" /><circle cx="475" cy="222" r="5" /><circle cx="480" cy="185" r="5" /><circle cx="482" cy="150" r="5" />
+    <circle cx="500" cy="300" r="5" /><circle cx="515" cy="255" r="5" /><circle cx="525" cy="225" r="5" /><circle cx="532" cy="198" r="5" />
+  </g>
+  <circle cx="368" cy="132" r="9" fill="#67E8F9" />
+
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" letter-spacing="2" fill="#9FB3C8">
+    <text x="32" y="420">SCHÉMA · 21 POINTS DE LA MAIN</text>
+    <text x="768" y="420" text-anchor="end" fill="#22D3EE">OPENCV · MEDIAPIPE</text>
+  </g>
+</svg>

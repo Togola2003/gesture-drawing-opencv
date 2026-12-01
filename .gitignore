@@ -1,0 +1,4 @@
+# Modèle MediaPipe : à télécharger (voir README), non versionné
+hand_landmarker.task
+.venv/
+__pycache__/
